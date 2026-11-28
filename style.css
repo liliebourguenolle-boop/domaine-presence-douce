@@ -169,3 +169,4 @@ nav a{text-align:center}
 .pole-cta{margin-top:16px;padding:10px 18px;font-size:12px}
 .slogan{margin:26px auto 0;max-width:32em;font-family:var(--display);font-style:italic;font-size:clamp(1.1rem,2.6vw,1.4rem);line-height:1.5;color:var(--gold)}
 .slogan+.lead{margin-top:18px}
+.h1-sub{display:block;margin-top:16px;font-size:clamp(1.05rem,2.6vw,1.45rem);line-height:1.4;letter-spacing:.04em;text-transform:none;color:var(--muted)}
