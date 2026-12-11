@@ -181,3 +181,10 @@ section h2{letter-spacing:0;text-transform:none}
 .cta,.ico{border-radius:999px}
 .follow{border-radius:16px}
 .h1-sub{font-family:var(--body);font-weight:400}
+
+/* Chiffres clés */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:36px auto;max-width:52em}
+.stats>div{background:var(--surface);border-radius:16px;padding:22px 14px}
+.stats b{display:block;font-family:var(--display);font-size:1.7rem;color:var(--gold);line-height:1.2;margin-bottom:6px}
+.stats span{font-size:.9rem;color:var(--fg)}
+a.badge{text-decoration:none}
