@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Domaine Presence Douce//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:journee-tnd-2027@domainepresencedouce.fr
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Journée des troubles du neurodéveloppement
+LOCATION:Ploërmel\, Morbihan
+DESCRIPTION:Premier événement de l'association Domaine Présence Douce. Infos : https://domainepresencedouce.fr/evenement.html
+URL:https://domainepresencedouce.fr/evenement.html
+END:VEVENT
+END:VCALENDAR
