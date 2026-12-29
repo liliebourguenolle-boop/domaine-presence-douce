@@ -218,3 +218,7 @@ nav a.nav-event{color:var(--rose);font-weight:600}
 .countdown span{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--fg)}
 .countdown-msg{font-family:var(--display);font-size:1.4rem;color:var(--rose)}
 button.cta-alt{border:1px solid var(--gold)}
+.event-meta{margin:0 auto 18px;font-size:1rem;color:var(--fg)}
+.program{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:24px auto 0;max-width:40em}
+.program span{padding:10px 18px;border-radius:999px;background:var(--surface);font-weight:600;font-size:.95rem}
+.poster{display:block;width:100%;max-width:420px;height:auto;margin:28px auto 0;border-radius:16px;box-shadow:0 18px 36px -22px rgba(90,58,42,.6)}

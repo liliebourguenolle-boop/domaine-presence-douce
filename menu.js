@@ -31,7 +31,7 @@ document.querySelectorAll('.share').forEach(function(btn){
 })();
 
 (function(){
-  var start=new Date('2027-02-14T00:00:00+01:00'),end=new Date('2027-02-15T00:00:00+01:00');
+  var start=new Date('2027-02-14T10:00:00+01:00'),end=new Date('2027-02-15T00:00:00+01:00');
   function tick(){
     var now=new Date(),ms=start-now;
     var card=document.querySelector('[data-event-card]');

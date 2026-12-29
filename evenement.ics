@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:journee-tnd-2027@domainepresencedouce.fr
 DTSTAMP:20261229T000000Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
+DTSTART:20270214T090000Z
+DTEND:20270214T160000Z
 SUMMARY:Journée des troubles du neurodéveloppement
-LOCATION:Ploërmel\, Morbihan
-DESCRIPTION:Premier événement de l'association Domaine Présence Douce. Infos : https://domainepresencedouce.fr/evenement.html
+LOCATION:La Fourmilière\, Ploërmel (à côté de la Biocoop)
+DESCRIPTION:Ateliers\, conférences\, espace sensoriel et rencontre avec l'association. Ouvert à tous\, entrée gratuite. Premier événement de l'association Domaine Présence Douce. Infos : https://domainepresencedouce.fr/evenement.html
 URL:https://domainepresencedouce.fr/evenement.html
 END:VEVENT
 END:VCALENDAR
